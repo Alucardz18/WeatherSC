@@ -23,4 +23,4 @@ npm start
 
 ## Preview
 
-![Weather App Screenshot](img.png)
+![Weather App Screenshot](/img.png)
