@@ -19,3 +19,8 @@ A dynamic weather app with:
 ## How to Run
 npm install  
 npm start
+
+
+## Preview
+
+![Weather App Screenshot](img.png)
