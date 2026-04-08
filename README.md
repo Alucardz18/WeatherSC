@@ -23,4 +23,6 @@ npm start
 
 ## Preview
 
-![Weather App Screenshot](/img.png)
+<p align="center">
+  <img src="image.png" width="700"/>
+</p>
