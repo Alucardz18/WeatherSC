@@ -1,0 +1,15 @@
+# secrets
+.env
+
+# dependencies
+node_modules/
+
+# logs
+*.log
+logs/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
